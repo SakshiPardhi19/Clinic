@@ -1431,6 +1431,11 @@ section,
 # Home About Section
 --------------------------------------------------------------*/
 .home-about {
+  background-image: url("assets\img\bg\abstract-bg-3.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
   padding: 100px 0;
   background-color: var(--surface-color);
 }
@@ -1571,12 +1576,14 @@ section,
 }
 
 .home-about .about-visual .floating-card {
+  /* max-width: 240px; */
+  padding: 10px 12px;
   position: absolute;
   bottom: -30px;
   left: -30px;
   background-color: var(--surface-color);
   padding: 1.5rem;
-  border-radius: 8px;
+  border-radius: 20px;
   box-shadow: 0 15px 40px color-mix(in srgb, var(--default-color), transparent 90%);
   border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
 }
@@ -1881,7 +1888,12 @@ section,
 }
 
 .featured-departments .highlight-cta {
-  color: var(--accent-color);
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 24px;
+  background-color: #c62828;
+  border-radius: 6px;
+  color:#ffffff;
   text-decoration: none;
   font-weight: 500;
   font-size: 14px;
@@ -1891,7 +1903,9 @@ section,
 }
 
 .featured-departments .highlight-cta:hover {
+  background-color: #b31f1f;
   color: color-mix(in srgb, var(--accent-color), transparent 20%);
+  transform: translateY();
 }
 
 .featured-departments .emergency-banner {
@@ -1963,6 +1977,7 @@ section,
   .featured-departments .department-highlight {
     padding: 30px 20px;
     text-align: center;
+
   }
 
   .featured-departments .highlight-icon {
@@ -2169,7 +2184,7 @@ section,
 .featured-services .service-info h4 {
   font-size: 18px;
   font-weight: 400;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   color: var(--heading-color);
   line-height: 1.4;
 }
